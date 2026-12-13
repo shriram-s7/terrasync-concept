@@ -153,10 +153,65 @@ footer,
   height: 96px;
   border-bottom: 1px solid var(--line);
 }
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.project-links a,
 .about {
   border: 1px solid #ffffff50;
   padding: 11px 17px;
-  background: #0916114d;
+  background: #091611b8;
+  min-height: 44px;
+}
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 550;
+  border-radius: 7px;
+}
+.project-links a:hover {
+  border-color: var(--sage);
+  background: var(--panel);
+}
+.project-links a:focus-visible {
+  outline: 3px solid #f4be6c;
+  outline-offset: 2px;
+}
+@media (max-width: 800px) {
+  .project-links a {
+    padding: 0;
+    width: 44px;
+  }
+  .project-links a span {
+    display: none;
+  }
+  .project-links {
+    gap: 5px;
+  }
+}
+@media (max-width: 440px) {
+  .landing .brand small, .landing .about svg {
+    display: none;
+  }
+  .landing {
+    --pad: 4vw;
+  }
+  .landing .brand {
+    font-size: 17px;
+    gap: 3px;
+  }
+  .landing .brand svg {
+    width: 23px;
+  }
+  .landing header {
+    margin-inline: 3vw;
+  }
 }
 .about svg {
   width: 16px;

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="44" viewBox="0 0 185 44">
+  <title>Open live demo</title>
+  <rect x=".5" y=".5" width="184" height="43" rx="7" fill="#10251e" stroke="#547563"/>
+  <svg x="15" y="12" width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="m12 1.608 12 20.784H0Z"/></svg>
+  <text x="45" y="27" fill="#f3f4eb" font-family="Arial,sans-serif" font-weight="bold" font-size="16">Open live demo</text>
+</svg>

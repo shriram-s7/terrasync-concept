@@ -1,6 +1,13 @@
 # TerraSync concept preview
 
-This is a concept demo only. Team The Elite will build the app from scratch during the on-site finals. Keep this pre-event preview separate from the competition implementation and disclose it as a design demonstration.
+A wildlife camera spots an elephant near a village. The next camera goes offline. Where should the forest team check first?
+
+**This concept demo uses scripted events and fictional data.** Team The Elite will build the app from scratch during the on-site finals.
+
+[![Open live demo on Vercel](docs/live.svg)](https://terrasync-concept.vercel.app/)
+[![Watch the project demo on YouTube](docs/watch.svg)](https://youtu.be/_vEPYGkd4hw)
+
+## Run locally
 
 Run npm ci and npm run offline to generate TerraSync.html for offline use. For development use Node 20.19+ or 22.12+, run npm ci, then npm run dev. Run npm run build for the static dist folder and npm run offline to regenerate the standalone HTML.
 

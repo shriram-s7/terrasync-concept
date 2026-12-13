@@ -33,6 +33,8 @@ import "@fontsource-variable/manrope/index.css";
 import "@fontsource-variable/inter/index.css";
 import "@fontsource/ibm-plex-mono/latin-400.css";
 import "./style.css";
+import youtube from "./youtube.svg";
+import github from "./github.svg";
 const MapView = lazy(() =>
   import("./Map").then((m) => ({ default: m.MapView })),
 );
@@ -166,9 +168,21 @@ function App() {
         <section className="hero">
           <header>
             {brand}
-            <button className="about" onClick={() => go(6)}>
-              How it works <ArrowUpRight />
-            </button>
+            <div className="project-links">
+              <a href="https://youtu.be/_vEPYGkd4hw" target="_blank" rel="noopener noreferrer"
+                aria-label="Watch the project demo on YouTube" title="Watch the project demo on YouTube">
+                <img src={youtube} width="24" height="18" alt="" />
+                <span>Watch demo</span>
+              </a>
+              <a href="https://github.com/shriram-s7/terrasync-concept" target="_blank" rel="noopener noreferrer"
+                aria-label="View source on GitHub" title="View source on GitHub">
+                <img src={github} width="19" height="19" alt="" />
+                <span>GitHub</span>
+              </a>
+              <button className="about" onClick={() => go(6)}>
+                How it works <ArrowUpRight />
+              </button>
+            </div>
           </header>
           <article>
             <div className="overline">
